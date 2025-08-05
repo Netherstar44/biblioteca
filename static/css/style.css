@@ -1,0 +1,254 @@
+/* Custom styles for Library Management System */
+
+:root {
+    --library-primary: #2563eb;
+    --library-secondary: #059669;
+    --library-accent: #0891b2;
+    --library-warning: #d97706;
+    --library-success: #16a34a;
+    --library-danger: #dc2626;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--library-primary), var(--library-secondary));
+    color: white;
+    padding: 4rem 0;
+    margin-bottom: 0;
+}
+
+.hero-content {
+    padding: 2rem;
+}
+
+.hero-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+/* Feature Cards */
+.feature-card {
+    padding: 2rem 1rem;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Custom button styles */
+.btn-primary {
+    background-color: var(--library-primary);
+    border-color: var(--library-primary);
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-secondary {
+    background-color: var(--library-secondary);
+    border-color: var(--library-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: #047857;
+    border-color: #047857;
+}
+
+/* Navigation enhancements */
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+/* Card enhancements */
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 2px solid var(--bs-border-color);
+    font-weight: 600;
+}
+
+/* Table enhancements */
+.table th {
+    font-weight: 600;
+    border-bottom: 2px solid var(--bs-border-color);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(var(--bs-primary-rgb), 0.05);
+}
+
+/* Badge customizations */
+.badge {
+    font-weight: 500;
+}
+
+/* Form enhancements */
+.form-label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus {
+    border-color: var(--library-primary);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+.form-select:focus {
+    border-color: var(--library-primary);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+/* Alert customizations */
+.alert {
+    border: none;
+    border-left: 4px solid;
+}
+
+.alert-success {
+    border-left-color: var(--library-success);
+}
+
+.alert-warning {
+    border-left-color: var(--library-warning);
+}
+
+.alert-danger {
+    border-left-color: var(--library-danger);
+}
+
+.alert-info {
+    border-left-color: var(--library-accent);
+}
+
+/* Status indicators */
+.text-overdue {
+    color: var(--library-danger) !important;
+}
+
+.text-due-soon {
+    color: var(--library-warning) !important;
+}
+
+.text-available {
+    color: var(--library-success) !important;
+}
+
+/* Book grid enhancements */
+.book-grid .card {
+    height: 100%;
+}
+
+.book-grid .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.book-grid .card-text {
+    flex-grow: 1;
+}
+
+/* Error page */
+.error-page {
+    padding: 3rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 2rem 0;
+    }
+    
+    .hero-icon {
+        font-size: 3rem;
+    }
+    
+    .feature-icon {
+        font-size: 2rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Loading states */
+.btn.loading {
+    position: relative;
+    color: transparent;
+}
+
+.btn.loading:after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    border: 2px solid transparent;
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: button-loading-spinner 1s ease infinite;
+}
+
+@keyframes button-loading-spinner {
+    from {
+        transform: rotate(0turn);
+    }
+    to {
+        transform: rotate(1turn);
+    }
+}
+
+/* Dark mode adjustments */
+[data-bs-theme="dark"] .hero-section {
+    background: linear-gradient(135deg, #1e40af, #047857);
+}
+
+[data-bs-theme="dark"] .card {
+    background-color: var(--bs-gray-800);
+}
+
+[data-bs-theme="dark"] .table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .btn,
+    .alert {
+        display: none !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+}
